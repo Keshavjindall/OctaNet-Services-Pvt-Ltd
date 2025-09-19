@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Smart To-Do List</title>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+    <div class="container">
+        <h2>📌 Smart To-Do List</h2>
+
+        <form id="taskForm">
+            <input type="text" id="title" placeholder="Task Title" required>
+            <textarea id="description" rows="3" placeholder="Task Description"></textarea>
+            <input type="date" id="date" required>
+
+            <div class="time-container">
+                <select id="hour" class="time-select" required>
+                    <option value="">Hour</option>
+                </select>
+                <select id="minute" class="time-select" required>
+                    <option value="">Min</option>
+                </select>
+                <button type="button" id="ampmBtn" class="ampm-btn">AM</button>
+            </div>
+
+            <button type="submit">Add Task</button>
+        </form>
+
+        <div id="taskList"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
